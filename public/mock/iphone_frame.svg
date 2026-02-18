@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 880" width="430" height="880">
+  <defs>
+    <!-- 画面領域をくり抜くマスク -->
+    <mask id="screen-cutout">
+      <!-- 全体を白（表示） -->
+      <rect x="0" y="0" width="430" height="880" fill="white"/>
+      <!-- 画面部分を黒（非表示＝透明） -->
+      <rect x="18" y="18" width="394" height="844" rx="40" ry="40" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- iPhone 本体 (画面部分がくり抜かれる) -->
+  <rect x="0" y="0" width="430" height="880" rx="55" ry="55"
+        fill="#1a1a1a" stroke="#333" stroke-width="2"
+        mask="url(#screen-cutout)"/>
+
+  <!-- 画面の縁取り -->
+  <rect x="18" y="18" width="394" height="844" rx="40" ry="40"
+        fill="none" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- ダイナミックアイランド (ピル型) -->
+  <rect x="155" y="30" width="120" height="33" rx="16.5" ry="16.5"
+        fill="#000"/>
+
+  <!-- サイドボタン (右: 電源) -->
+  <rect x="428" y="200" width="4" height="80" rx="2" ry="2" fill="#333"/>
+
+  <!-- サイドボタン (左: 音量上) -->
+  <rect x="-2" y="180" width="4" height="55" rx="2" ry="2" fill="#333"/>
+
+  <!-- サイドボタン (左: 音量下) -->
+  <rect x="-2" y="250" width="4" height="55" rx="2" ry="2" fill="#333"/>
+
+  <!-- サイドボタン (左: サイレントスイッチ) -->
+  <rect x="-2" y="130" width="4" height="30" rx="2" ry="2" fill="#333"/>
+</svg>

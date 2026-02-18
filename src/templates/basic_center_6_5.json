@@ -1,0 +1,24 @@
+{
+  "id": "basic_center_6_5",
+  "name": "ベーシック（中央・6.5インチ）",
+  "canvasSize": {
+    "width": 1284,
+    "height": 2778
+  },
+  "background": {
+    "color": "#FFFFFF"
+  },
+  "deviceMock": {
+    "src": "/mock/iphone_frame.svg",
+    "x": 92,
+    "y": 800,
+    "w": 1100,
+    "h": 2400
+  },
+  "screenSlot": {
+    "x": 138,
+    "y": 849,
+    "w": 1008,
+    "h": 2302
+  }
+}
